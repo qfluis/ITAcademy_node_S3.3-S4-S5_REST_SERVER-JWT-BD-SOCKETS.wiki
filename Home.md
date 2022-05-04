@@ -2,9 +2,6 @@ Welcome to the ITAcademy_node_S4-S5_REST_SERVER-JWT-BD-SOCKETS wiki!
 
 # Schema of inquirer
 
-Tenemos que crear el esquema de las pantallas del "inquirer".
-Ejemplo:
-
 ## Pantalla 1 (userMenu)
 * Seleccionar usuario -> Pantalla 2
 * Crear usuario (sin contraseña, solo el nombre)
